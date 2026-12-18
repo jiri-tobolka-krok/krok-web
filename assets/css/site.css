@@ -184,7 +184,7 @@ ul{margin:0;padding:0;list-style:none}
      ubíral půlku nahoře – a pedagožka u tabule má hlavu na 8.–50. pixelu
      z tisíce, takže jí ve velkém okně mizela. Zdola je pod stoly podlaha,
      o kterou nejde. */
-  background:url(../img/hero-trida.jpg) 50% 0%/cover no-repeat;
+  background:url(../img/hero-trida-2026.jpg) 50% 0%/cover no-repeat;
   filter:saturate(var(--foto-sytost)) contrast(var(--foto-kontrast));
 }
 .hero::before{
@@ -381,10 +381,10 @@ ul{margin:0;padding:0;list-style:none}
      a ne jen zleva.
      Širokoúhlá fotka se do vysokého rámu nevejde – zbylo by z ní 36 % šířky
      a z místnosti fragment. Proto má mobil vlastní výřez na výšku
-     (hero-trida-mobil.jpg), vybraný tak, aby na něm byly oba stoly s dětmi.
+     (hero-trida-2026-mobil.jpg), vybraný tak, aby na něm byly oba stoly s dětmi.
      Vyměňuje se na dvou místech: v <picture> u obrázku a tady v podkladu. */
   .hero{min-height:clamp(33rem,108vw,42rem)}
-  .hero-obr{background-image:url(../img/hero-trida-mobil.jpg);background-position:50% 50%}
+  .hero-obr{background-image:url(../img/hero-trida-2026-mobil.jpg);background-position:50% 50%}
   .hero::before{background:linear-gradient(180deg,rgba(12,16,24,.60) 0%,rgba(12,16,24,.59) 50%,rgba(12,16,24,.63) 100%)}
   .hero-copy{max-width:none}
   .team-grid{grid-template-columns:repeat(2,1fr);gap:2rem 1.25rem}
