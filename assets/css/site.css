@@ -189,10 +189,15 @@ ul{margin:0;padding:0;list-style:none}
 }
 .hero::before{
   content:"";position:absolute;inset:0;z-index:-1;
+  /* Závoj drží sílu jen po text – ten končí shodně kolem 48 % šířky při
+     každé šířce okna – a za ním mizí rychleji než dřív, aby zbytek třídy
+     nebyl zbytečně potopený. Změřeno proti složené fotce: nejhorší kontrast
+     odstavce je 4,58:1 při 1440 px (AA pro běžný text je 4,5:1), nadpis má
+     4,4:1 při požadovaných 3:1. Další zesvětlení už odstavec shodí pod normu. */
   background:linear-gradient(96deg,
-    rgba(12,16,24,.63) 0%, rgba(12,16,24,.60) 34%,
-    rgba(12,16,24,.50) 50%, rgba(12,16,24,.17) 62%,
-    rgba(12,16,24,.02) 72%, rgba(12,16,24,0) 80%);
+    rgba(12,16,24,.61) 0%, rgba(12,16,24,.58) 34%,
+    rgba(12,16,24,.48) 50%, rgba(12,16,24,.12) 57%,
+    rgba(12,16,24,.02) 64%, rgba(12,16,24,0) 70%);
 }
 .hero .wrap{width:100%}
 /* Měkký stín drží text čitelný i nad světlými odlesky podlahy,
@@ -385,7 +390,7 @@ ul{margin:0;padding:0;list-style:none}
      Vyměňuje se na dvou místech: v <picture> u obrázku a tady v podkladu. */
   .hero{min-height:clamp(33rem,108vw,42rem)}
   .hero-obr{background-image:url(../img/hero-trida-2026-mobil.jpg);background-position:50% 50%}
-  .hero::before{background:linear-gradient(180deg,rgba(12,16,24,.60) 0%,rgba(12,16,24,.59) 50%,rgba(12,16,24,.63) 100%)}
+  .hero::before{background:linear-gradient(180deg,rgba(12,16,24,.56) 0%,rgba(12,16,24,.55) 50%,rgba(12,16,24,.59) 100%)}
   .hero-copy{max-width:none}
   .team-grid{grid-template-columns:repeat(2,1fr);gap:2rem 1.25rem}
   .person-photo{max-width:none}
@@ -1047,12 +1052,12 @@ ul{margin:0;padding:0;list-style:none}
    český hero se tím nemění. */
 .hero-en::before{
   background:linear-gradient(96deg,
-    rgba(12,16,24,.78) 0%, rgba(12,16,24,.76) 34%,
-    rgba(12,16,24,.60) 50%, rgba(12,16,24,.22) 62%,
-    rgba(12,16,24,.03) 72%, rgba(12,16,24,0) 80%);
+    rgba(12,16,24,.76) 0%, rgba(12,16,24,.74) 34%,
+    rgba(12,16,24,.58) 50%, rgba(12,16,24,.16) 57%,
+    rgba(12,16,24,.02) 64%, rgba(12,16,24,0) 70%);
 }
 @media (max-width:760px){
-  .hero-en::before{background:linear-gradient(180deg,rgba(12,16,24,.59) 0%,rgba(12,16,24,.58) 50%,rgba(12,16,24,.63) 100%)}
+  .hero-en::before{background:linear-gradient(180deg,rgba(12,16,24,.55) 0%,rgba(12,16,24,.54) 50%,rgba(12,16,24,.59) 100%)}
 }
 
 /* --- bez rámečků ---------------------------------------------------------
@@ -1174,9 +1179,9 @@ body.en .facts{padding-block:clamp(1.5rem,3vw,2.25rem)}
 @media (min-width:761px) and (max-width:1000px){
   .hero::before{
     background:linear-gradient(96deg,
-      rgba(12,16,24,.63) 0%, rgba(12,16,24,.61) 45%,
-      rgba(12,16,24,.54) 66%, rgba(12,16,24,.24) 82%,
-      rgba(12,16,24,.05) 92%, rgba(12,16,24,0) 100%);
+      rgba(12,16,24,.59) 0%, rgba(12,16,24,.57) 45%,
+      rgba(12,16,24,.50) 66%, rgba(12,16,24,.14) 74%,
+      rgba(12,16,24,.02) 84%, rgba(12,16,24,0) 92%);
   }
 }
 
